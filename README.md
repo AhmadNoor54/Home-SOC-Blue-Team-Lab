@@ -19,6 +19,16 @@ The lab generates controlled attack traffic from Kali Linux, detects suspicious 
 - Simulate and detect common network and web-based threats.
 - Validate alerts and document detection results.
 
+## Repository Structure
+
+```text
+
+architecture/  → SOC architecture and network design
+docs/          → Setup, attack simulation, testing, limitations, and lessons learned
+rules/         → Suricata and Wazuh detection rules
+scripts/       → Lab helper scripts
+screenshots/   → Project evidence and detection screenshots
+
 ---
 
 ## Evidence
@@ -59,17 +69,6 @@ The repository contains screenshots captured from the working lab.
 
 ---
 
-## Repository Structure
-
-```text
-
-architecture/  → SOC architecture and network design
-docs/          → Setup, attack simulation, testing, limitations, and lessons learned
-rules/         → Suricata and Wazuh detection rules
-scripts/       → Lab helper scripts
-screenshots/   → Project evidence and detection screenshots
-
-```
 
 ## Documentation Map
 
