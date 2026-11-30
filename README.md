@@ -27,6 +27,21 @@ The lab generates controlled attack traffic from Kali Linux, detects suspicious 
 - `scripts/` — Lab helper scripts
 - `screenshots/` — Project evidence and detection screenshots
 
+## Documentation Map
+
+| Document | Purpose |
+|---|---|
+| [`architecture/architecture.md`](architecture/architecture.md) | Network and detection architecture |
+| [`docs/setup-guide.md`](docs/setup-guide.md) | Full environment setup |
+| [`docs/attack-simulation.md`](docs/attack-simulation.md) | End-to-end attack simulation |
+| [`docs/detection-testing.md`](docs/detection-testing.md) | Rule-by-rule testing |
+| [`docs/rule-reference.md`](docs/rule-reference.md) | Detection and MITRE mapping reference |
+| [`docs/lessons-learned.md`](docs/lessons-learned.md) | Troubleshooting and engineering lessons |
+| [`docs/known-limitations.md`](docs/known-limitations.md) | Detection and architecture limitations |
+| [`screenshots/README.md`](screenshots/README.md) | Evidence index |
+| [`SECURITY.md`](SECURITY.md) | security policy |
+---
+
 
 ## Evidence
 
@@ -65,20 +80,3 @@ The repository contains screenshots captured from the working lab.
 ![Sysmon](screenshots/12-sysmon-telemetry.png)
 
 ---
-
-
-## Documentation Map
-
-| Document | Purpose |
-|---|---|
-| [`architecture/architecture.md`](architecture/architecture.md) | Network and detection architecture |
-| [`docs/setup-guide.md`](docs/setup-guide.md) | Full environment setup |
-| [`docs/attack-simulation.md`](docs/attack-simulation.md) | End-to-end attack simulation |
-| [`docs/detection-testing.md`](docs/detection-testing.md) | Rule-by-rule testing |
-| [`docs/rule-reference.md`](docs/rule-reference.md) | Detection and MITRE mapping reference |
-| [`docs/lessons-learned.md`](docs/lessons-learned.md) | Troubleshooting and engineering lessons |
-| [`docs/known-limitations.md`](docs/known-limitations.md) | Detection and architecture limitations |
-| [`screenshots/README.md`](screenshots/README.md) | Evidence index |
-| [`SECURITY.md`](SECURITY.md) | security policy |
----
-
