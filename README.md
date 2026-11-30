@@ -71,16 +71,6 @@ screenshots/   → Project evidence and detection screenshots
 
 ```
 
-## Ethical Use
-
-This repository is intended for authorized cybersecurity education, Blue Team training, detection engineering, and controlled laboratory experimentation.
-
-**Only test systems you own or are explicitly authorized to assess.** Never run the attack simulations against public or third-party infrastructure.
-
-See [`SECURITY.md`](SECURITY.md) for the repository security policy.
-
----
-
 ## Documentation Map
 
 | Document | Purpose |
@@ -93,22 +83,6 @@ See [`SECURITY.md`](SECURITY.md) for the repository security policy.
 | [`docs/lessons-learned.md`](docs/lessons-learned.md) | Troubleshooting and engineering lessons |
 | [`docs/known-limitations.md`](docs/known-limitations.md) | Detection and architecture limitations |
 | [`screenshots/README.md`](screenshots/README.md) | Evidence index |
-
+| [`SECURITY.md`](SECURITY.md) | security policy |
 ---
 
-## 👨‍💻 Author
-
-**Ahmad Noor**
-
-Areas of interest:
-
-- Blue Team Operations
-- SOC Analysis
-- Network Security
-- Security Automation
-
----
-
-## License
-
-See [`LICENSE`](LICENSE).
